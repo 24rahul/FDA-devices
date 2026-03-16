@@ -1,8 +1,7 @@
 # FDA AI/ML Device Clinical Evidence
 
 Three-step pipeline to map clinical evidence for FDA-cleared AI/ML medical devices.
-Data source: [FDA AI/ML device list](https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices) (1,248 devices as of July 2025).
-
+Data source: [FDA AI/ML device list](https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices).
 - **s1** -- PubMed search for outcome studies (mortality, morbidity, LOS, readmissions, complications)
 - **s2** -- scrape FDA 510(k) pages for ClinicalTrials.gov links
 - **s3** -- pull published abstracts for trials found in s2
